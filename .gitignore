@@ -1,0 +1,15 @@
+# Archivos compilados de java
+*.class
+
+# Carpetas de compilación
+bin/
+build/
+out/
+target/
+
+# Configuraciones personales de IDE
+.idea/
+*.iml
+.project
+.classpath
+.settings/
