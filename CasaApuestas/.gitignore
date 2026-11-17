@@ -1,12 +1,29 @@
-# Compilados
-bin/
 *.class
+bin/
+build/
+out/
+target/
 
-# Eclipse
+*.log
+hs_err_pid*
+
 .metadata/
 .settings/
-*.launch
 
-# Sistema
+.idea/
+*.iml
+
+.vscode/
+
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
 .DS_Store
 Thumbs.db
+desktop.ini
+*.bak
+*~
