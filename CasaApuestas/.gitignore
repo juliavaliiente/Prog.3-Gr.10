@@ -1,0 +1,12 @@
+# Compilados
+bin/
+*.class
+
+# Eclipse
+.metadata/
+.settings/
+*.launch
+
+# Sistema
+.DS_Store
+Thumbs.db

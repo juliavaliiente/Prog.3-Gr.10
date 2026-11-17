@@ -9,11 +9,9 @@ target/
 *.log
 hs_err_pid*
 
-# Eclipse
+# Eclipse (.project y .classpath SÍ se suben para poder importar el proyecto)
 .metadata/
 .settings/
-.project
-.classpath
 
 # IntelliJ IDEA
 .idea/
