@@ -9,7 +9,7 @@ target/
 *.log
 hs_err_pid*
 
-# Eclipse (.project y .classpath SÍ se suben para poder importar el proyecto)
+# Eclipse
 .metadata/
 .settings/
 
