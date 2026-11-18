@@ -119,6 +119,8 @@ public class VentanaDeportes extends JFrame {
                     .setCellRenderer(new RepresentadorCuotas(mercados, apuestasSeleccionadas));
         }
 
+        //IAG (Claude) - MouseListener de la tabla de mercados
+        //SIN CAMBIOS
         tablaMercados.addMouseListener(new MouseAdapter() {
             @Override
             public void mouseClicked(MouseEvent evento) {
@@ -186,6 +188,9 @@ public class VentanaDeportes extends JFrame {
         JList<String> listaApuestas = new JList<>(modeloCuponApuestas);
         listaApuestas.setVisibleRowCount(8);
         listaApuestas.setFixedCellHeight(42);
+
+        //IAG (Claude) - Renderer personalizado de la lista de apuestas
+        //ADAPTADO: Adaptación del código original para mejorar visualización y formato de la lista
         listaApuestas.setCellRenderer(new DefaultListCellRenderer() {
             private static final long serialVersionUID = 1L;
 
@@ -261,6 +266,8 @@ public class VentanaDeportes extends JFrame {
         tablaMercados.repaint();
     }
 
+    //IAG (Claude) - Actualización de las cuotas
+    //ADAPTADO: Adaptación del código original para añadir los mensajes en el momento correcto
     private void actualizarCupon(String mensaje) {
         modeloCuponApuestas.clear();
         double cuotaCombinada = 1.0;
@@ -284,6 +291,8 @@ public class VentanaDeportes extends JFrame {
         }
     }
 
+    //IAG (Claude) - Cálculo del retorno potencial
+    //ADAPTADO: Adaptación del código original para mejorar las excepciones y el JOptionPane
     private void calcularRetornoPotencial() {
         if (apuestasSeleccionadas.isEmpty()) {
             JOptionPane.showMessageDialog(this,
@@ -320,13 +329,14 @@ public class VentanaDeportes extends JFrame {
         }
     }
 
+    
     private static List<MercadoPartidos> crearMercadosEjemplo() {
         List<MercadoPartidos> mercadosEjemplo = new ArrayList<>();
         mercadosEjemplo.add(crearMercadoFutbol("Athletic Club - Real Sociedad"));
         mercadosEjemplo.add(crearMercadoFutbol("Real Madrid - Barcelona"));
-        mercadosEjemplo.add(crearMercadoFutbol("Atlético de Madrid - Girona"));
+        mercadosEjemplo.add(crearMercadoFutbol("Atlético de Madrid - Villarreal"));
         mercadosEjemplo.add(crearMercadoTenis("Carlos Alcaraz - Jannik Sinner"));
-        mercadosEjemplo.add(crearMercadoTenis("Paula Badosa - Iga Swiatek"));
+        mercadosEjemplo.add(crearMercadoTenis("Paula Badosa - Aryna Sabalenka"));
         return mercadosEjemplo;
     }
 
@@ -400,7 +410,8 @@ public class VentanaDeportes extends JFrame {
             return etiqueta;
         }
     }
-
+    //IAG (Claude) - Renderer de las celdas de cuotas
+    //ADAPTADO: Adaptación del código original para mejorar el diseño de la tabla, calcular el índice de la selección y obtener la selección correspondiente
     private static class RepresentadorCuotas extends JButton implements TableCellRenderer {
         private static final long serialVersionUID = 1L;
         private final transient List<MercadoPartidos> mercados;
