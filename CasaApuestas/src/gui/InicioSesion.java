@@ -74,11 +74,12 @@ public class InicioSesion extends JDialog {
         });
         campoNombreUsuario.addActionListener(evento -> campoContraseña.requestFocusInWindow());
     }
-
+    
     private void autenticar() {
         String nombreUsuario = campoNombreUsuario.getText().trim();
         String contraseña = new String(campoContraseña.getPassword());
-
+        // IAG (Claude) - Validación del inicio de sesión
+        // SIN CAMBIOS
         if (!nombreUsuario.isEmpty() && !contraseña.trim().isEmpty()) {
             usuarioAutenticado = new Usuario(nombreUsuario, contraseña.length());
             dispose();
