@@ -88,7 +88,9 @@ public class VentanaTragamonedas extends JFrame {
         };
         JTable tablaHistorial = new JTable(modeloHistorial);
         tablaHistorial.setRowHeight(24);
-
+        
+        //IAG (Claude) - Renderers y mouseListeners del historial
+        //ADAPTADO: Adaptación del código original para mejorar el diseño de la ventana del historial y del mouseEvent
         DefaultTableCellRenderer representadorCentrado = new DefaultTableCellRenderer();
         representadorCentrado.setHorizontalAlignment(SwingConstants.CENTER);
         tablaHistorial.setDefaultRenderer(Object.class, representadorCentrado);
@@ -125,6 +127,8 @@ public class VentanaTragamonedas extends JFrame {
         add(panelInferior, BorderLayout.CENTER);
     }
 
+    //IAG (Claude) - Hilo independiente del giro
+    //SIN CAMBIOS
     private void girar() {
         if (estaGirando) {
             return;
@@ -214,6 +218,8 @@ public class VentanaTragamonedas extends JFrame {
         return combinacion[0] + " - " + combinacion[1] + " - " + combinacion[2];
     }
 
+    //IAG (Claude) - Renderer de la columna del resultado
+    //ADAPTADO: Adaptación del código original para mejorar el diseño de la tabla del resultado
     private static class RepresentadorResultado extends DefaultTableCellRenderer {
         private static final long serialVersionUID = 1L;
 
