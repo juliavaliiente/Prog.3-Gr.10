@@ -163,6 +163,8 @@ public class VentanaDeportes extends JFrame {
 		UtilImagenes.descargarImagenesDeportivasEnSegundoPlano(tablaMercados::repaint);
 	}
 
+	//IAG (herramienta: ChatGPT)
+	//ADAPTADO: Código adaptado para mejorar la creación de la cabecera.
 	private JPanel crearCabecera() {
 		JPanel panel = new JPanel(new BorderLayout(12, 5));
 		panel.setBorder(BorderFactory.createEmptyBorder(14, 18, 8, 18));
@@ -284,6 +286,8 @@ public class VentanaDeportes extends JFrame {
 		tablaMercados.repaint();
 	}
 
+	//IAG (herramienta: ChatGPT)
+	//ADAPTADO: Código adaptado para actualizar correctamente el cupón
 	private void actualizarCupon(String mensaje) {
 		modeloCuponApuestas.clear();
 		double cuotaCombinada = 1.0;
@@ -307,6 +311,8 @@ public class VentanaDeportes extends JFrame {
 		}
 	}
 
+	//IAG (herramienta: ChatGPT)
+	//ADAPTADO: Código adaptado para calcular eficazmente el retorno de las apuestas
 	private void calcularRetornoPotencial() {
 		if (apuestasSeleccionadas.isEmpty()) {
 			JOptionPane.showMessageDialog(this,
@@ -493,6 +499,8 @@ public class VentanaDeportes extends JFrame {
 		}
 	}
 
+	//IAG (herramienta: ChatGPT)
+	//ADAPTADO: Código adaptado para mostrar las cuotas como botones y destacar las selecciones elegidas en la tabla.
 	private static class RepresentadorCuotas extends JButton implements TableCellRenderer {
 		private static final long serialVersionUID = 1L;
 		private final transient List<MercadoPartidos> mercados;
