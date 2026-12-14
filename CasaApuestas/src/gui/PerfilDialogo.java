@@ -191,6 +191,8 @@ public class PerfilDialogo extends JDialog {
 		}
 	}
 
+	//IAG (herramienta: ChatGPT)
+	//ADAPTADO: Código adaptado para mostrar los detalles de la apuesta seleccionada en la tabla.
 	private void mostrarDetalleSeleccionado() {
 		int filaVista = tablaHistoria.getSelectedRow();
 		if (filaVista < 0) {
