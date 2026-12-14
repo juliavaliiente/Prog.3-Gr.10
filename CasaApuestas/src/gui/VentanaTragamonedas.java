@@ -75,6 +75,8 @@ public class VentanaTragamonedas extends JFrame {
 				Aplicacion.cerrarSesion();
 			}
 		});
+		//IAG (herramienta: ChatGPT)
+		//ADAPTADO: Código adaptado para mejorar la calidad de creación de paneles
 		JPanel panelAcciones = new JPanel(new FlowLayout(FlowLayout.RIGHT, 8, 0));
 		panelAcciones.add(etiquetaSaldo);
 		panelAcciones.add(botonPerfil);
@@ -162,6 +164,8 @@ public class VentanaTragamonedas extends JFrame {
 		add(panelInferior, BorderLayout.CENTER);
 	}
 
+	//IAG (herramienta: ChatGPT)
+	//ADAPTADO: Código adaptado para el correcto funcionamiento del giro de las slots
 	private void girar() {
 		if (estaGirando) {
 			return;
@@ -227,6 +231,8 @@ public class VentanaTragamonedas extends JFrame {
 		}
 	}
 
+	//IAG (herramienta: ChatGPT)
+	//ADAPTADO: Adaptado para optimizar el código.
 	private void finalizarTirada(String[] combinacion, String textoCombinacion, boolean hayPremio) {
 		actualizarRodillos(combinacion);
 		double retornoPotencial = importeTiradaActual * 100.0;
@@ -318,6 +324,7 @@ public class VentanaTragamonedas extends JFrame {
 	private String convertirATexto(String[] combinacion) {
 		return combinacion[0] + " - " + combinacion[1] + " - " + combinacion[2];
 	}
+	
 
 	private static class RepresentadorResultado extends DefaultTableCellRenderer {
 		private static final long serialVersionUID = 1L;
