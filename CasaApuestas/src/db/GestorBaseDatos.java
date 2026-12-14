@@ -45,6 +45,8 @@ public final class GestorBaseDatos {
 		}
 	}
 
+	//IAG (herramienta: ChatGPT)
+	//ADAPTADO: Código adaptado para conectar correctamente el programa con la base de datos
 	private static Connection obtenerConexion() throws SQLException {
 		try {
 			Class.forName("org.sqlite.JDBC");
@@ -116,6 +118,8 @@ public final class GestorBaseDatos {
 		return true;
 	}
 
+	//IAG (herramienta: ChatGPT)
+	//ADAPTADO: Código adaptado para comprobar los datos, quitar el dinero de la cuenta y guardar la apuesta.
 	public static boolean registrarMovimiento(Usuario usuario, String seccion, String actividad, double cuota,
 			double importe, double retornoPotencial, double retornoObtenido, String resultado) throws SQLException {
 		if (usuario == null || seccion == null || seccion.trim().isEmpty() || actividad == null
